@@ -1,15 +1,15 @@
 Téléchargement du registre (ODRÉ)…
   143712 lignes lues
   35014 centroïdes de communes
-  Overpass : 29 tuiles, 10 à rafraîchir
-  Overpass tuile 46.0,4.5,47.5,9.7 : 555 objets
-  Overpass tuile 47.5,-5.3,49.0,-1.5 : 72 objets
-  Overpass tuile 49.0,-5.3,51.2,-1.5 : échec (Overpass indisponible (HTTP Error 504: Gateway Time-out))
-  Overpass tuile 49.0,-1.5,51.2,1.5 : échec (Overpass indisponible (HTTP Error 504: Gateway Timeout))
-  Overpass tuile 49.0,1.5,51.2,4.5 : 236 objets
-  Overpass tuile 49.0,4.5,51.2,9.7 : 4361 objets
-  Overpass : budget temps atteint, suite à la prochaine exécution
-  OSM : 13885 objets (4 tuiles rafraîchies, 0 jamais extraites)
+  Overpass : 29 tuiles, 7 à rafraîchir
+  Overpass tuile 49.0,-5.3,51.2,-1.5 : 2664 objets
+  Overpass tuile 49.0,-1.5,51.2,1.5 : 206 objets
+  Overpass tuile 15.8,-61.9,16.6,-60.9 : 19 objets
+  Overpass tuile 14.35,-61.3,14.95,-60.75 : 9 objets
+  Overpass tuile 2.1,-54.7,5.9,-51.5 : 18 objets
+  Overpass tuile -21.45,55.15,-20.8,55.9 : 30 objets
+  Overpass tuile -13.1,44.95,-12.55,45.35 : 37 objets
+  OSM : 13890 objets (7 tuiles rafraîchies, 0 jamais extraites)
   OSM : 1282 installations rapprochées, 354 exploitants récupérés
   CRE : 8663 dossiers PV / stockage retenus (CRE)
   CRE : 588 installations rattachées à un dossier lauréat
@@ -19,8 +19,8 @@ SIRENE : établissements de production d'électricité (NAF 35.11Z)…
   SIRENE : 387 / 511 sociétés candidates CRE retrouvées
   SIRENE stock : 246181 établissements 35.11Z actifs dans 30449 communes, 162779 sociétés de production en France
   SIRENE national : 287 installations rattachées par le nom du site ou de la commune
-  dirigeants : 4 SIREN interrogés en 1 s (0 échecs, 3 restants) ; 1540 exploitants précisés
-  dirigeants personnes physiques : 2 SIREN examinés en 2 s (0 échecs, 0 restants) ; 80 installations rattachées à un groupe
+  dirigeants : 0 SIREN interrogés en 0 s (0 échecs, 3 restants) ; 1540 exploitants précisés
+  dirigeants personnes physiques : 0 SIREN examinés en 0 s (0 échecs, 0 restants) ; 80 installations rattachées à un groupe
   SIRENE : {'mode': 'stock Parquet', 'societes_rattachees': 1908, 'national': 287, 'exploitants': 1646, 'holdings': 1540, 'dirigeant_commun': 80}
 Exploitants étrangers (GLEIF)…
   GLEIF : 15 sociétés étrangères en sommet de chaîne, 0 interrogées (0 restantes) ; 3 installations à exploitant étranger, 0 rattachées à leur maison mère
