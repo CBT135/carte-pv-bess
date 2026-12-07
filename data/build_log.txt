@@ -1,5 +1,6 @@
 Téléchargement du registre (ODRÉ)…
   143712 lignes lues
+  geo.api.gouv.fr (essai 1) : https://geo.api.gouv.fr/communes?type=arrondissement-municipal&fields=code,nom,centre&format=json indisponible (HTTP Error 504: Gateway Time-out)
   35014 centroïdes de communes
   Overpass : 29 tuiles, 0 à rafraîchir
   OSM : 13890 objets (0 tuiles rafraîchies, 0 jamais extraites)
