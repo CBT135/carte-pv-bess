@@ -1,8 +1,12 @@
 Téléchargement du registre (ODRÉ)…
   143712 lignes lues
   35014 centroïdes de communes
-  Overpass : 29 tuiles, 0 à rafraîchir
-  OSM : 13890 objets (0 tuiles rafraîchies, 0 jamais extraites)
+  Overpass : 29 tuiles, 4 à rafraîchir
+  Overpass tuile 41.3,-5.3,43.0,-1.5 : 598 objets
+  Overpass tuile 41.3,1.5,43.0,4.5 : échec (Overpass indisponible (HTTP Error 504: Gateway Time-out))
+  Overpass tuile 43.0,-5.3,44.5,-1.5 : 29 objets
+  Overpass tuile 43.0,-1.5,44.5,1.5 : échec (Overpass indisponible (HTTP Error 504: Gateway Timeout))
+  OSM : 13895 objets (2 tuiles rafraîchies, 0 jamais extraites)
   OSM : 1282 installations rapprochées, 354 exploitants récupérés
   CRE : 8663 dossiers PV / stockage retenus (CRE)
   CRE : 588 installations rattachées à un dossier lauréat
