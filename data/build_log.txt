@@ -1,26 +1,24 @@
 Téléchargement du registre (ODRÉ)…
-  143712 lignes lues
+  145274 lignes lues
   35014 centroïdes de communes
-  Overpass : 29 tuiles, 3 à rafraîchir
-  Overpass tuile 41.3,1.5,43.0,4.5 : 197 objets
-  Overpass tuile 47.5,-1.5,49.0,1.5 : 120 objets
-  Overpass tuile 46.0,4.5,47.5,9.7 : échec (Overpass indisponible (HTTP Error 504: Gateway Time-out))
-  OSM : 13962 objets (2 tuiles rafraîchies, 0 jamais extraites)
-  OSM : 1284 installations rapprochées, 354 exploitants récupérés
+  Overpass : 29 tuiles, 1 à rafraîchir
+  Overpass tuile 46.0,4.5,47.5,9.7 : 555 objets
+  OSM : 13962 objets (1 tuiles rafraîchies, 0 jamais extraites)
+  OSM : 1285 installations rapprochées, 354 exploitants récupérés
   CRE : 8663 dossiers PV / stockage retenus (CRE)
-  CRE : 588 installations rattachées à un dossier lauréat
+  CRE : 597 installations rattachées à un dossier lauréat
 SIRENE : établissements de production d'électricité (NAF 35.11Z)…
   téléchargement https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20261201-075748/stock-stocketablissement-parquet.parquet
   téléchargement https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20261201-075253/stock-stockunitelegale-parquet.parquet
-  SIRENE : 387 / 511 sociétés candidates CRE retrouvées
+  SIRENE : 394 / 518 sociétés candidates CRE retrouvées
   SIRENE stock : 246181 établissements 35.11Z actifs dans 30449 communes, 162779 sociétés de production en France
-  SIRENE national : 287 installations rattachées par le nom du site ou de la commune
-  dirigeants : 0 SIREN interrogés en 0 s (0 échecs, 3 restants) ; 1545 exploitants précisés
-  dirigeants personnes physiques : 0 SIREN examinés en 0 s (0 échecs, 0 restants) ; 80 installations rattachées à un groupe
-  SIRENE : {'mode': 'stock Parquet', 'societes_rattachees': 1908, 'national': 287, 'exploitants': 1647, 'holdings': 1545, 'dirigeant_commun': 80}
+  SIRENE national : 291 installations rattachées par le nom du site ou de la commune
+  dirigeants : 18 SIREN interrogés en 3 s (0 échecs, 3 restants) ; 1575 exploitants précisés
+  dirigeants personnes physiques : 312 SIREN examinés en 139 s (0 échecs, 0 restants) ; 73 installations rattachées à un groupe
+  SIRENE : {'mode': 'stock Parquet', 'societes_rattachees': 1939, 'national': 291, 'exploitants': 1683, 'holdings': 1575, 'dirigeant_commun': 73}
 Exploitants étrangers (GLEIF)…
   GLEIF : 13 sociétés étrangères en sommet de chaîne, 0 interrogées (0 restantes) ; 3 installations à exploitant étranger, 0 rattachées à leur maison mère
   Wikidata : 14 centrales solaires / stockage avec exploitant
   Wikidata : {'source': 'Wikidata', 'objets': 14, 'exploitants': 2, 'localisees': 1}
-  Déduction : 32 par les autres tranches du site, 13 par la codification du nom
-OK : 3743 installations (14847.3 MW PV, 2448.0 MW BESS), 0 sans coordonnées, exclusions {'≤ seuil': 98707, 'agrégats < 36 kW': 33429}
+  Déduction : 31 par les autres tranches du site, 13 par la codification du nom
+OK : 3794 installations (15160.5 MW PV, 2438.9 MW BESS), 0 sans coordonnées, exclusions {'≤ seuil': 100362, 'agrégats < 36 kW': 33280}
