@@ -12,8 +12,8 @@ SIRENE : établissements de production d'électricité (NAF 35.11Z)…
   SIRENE : 394 / 518 sociétés candidates CRE retrouvées
   SIRENE stock : 246181 établissements 35.11Z actifs dans 30449 communes, 162779 sociétés de production en France
   SIRENE national : 291 installations rattachées par le nom du site ou de la commune
-  dirigeants : 1 SIREN interrogés en 0 s (0 échecs, 3 restants) ; 1575 exploitants précisés
-  dirigeants personnes physiques : 1 SIREN examinés en 1 s (0 échecs, 0 restants) ; 73 installations rattachées à un groupe
+  dirigeants : 0 SIREN interrogés en 0 s (0 échecs, 3 restants) ; 1575 exploitants précisés
+  dirigeants personnes physiques : 0 SIREN examinés en 0 s (0 échecs, 0 restants) ; 73 installations rattachées à un groupe
   SIRENE : {'mode': 'stock Parquet', 'societes_rattachees': 1939, 'national': 291, 'exploitants': 1683, 'holdings': 1575, 'dirigeant_commun': 73}
 Exploitants étrangers (GLEIF)…
   GLEIF : 13 sociétés étrangères en sommet de chaîne, 0 interrogées (0 restantes) ; 3 installations à exploitant étranger, 0 rattachées à leur maison mère
