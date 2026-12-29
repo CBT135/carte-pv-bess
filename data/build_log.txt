@@ -1,9 +1,16 @@
 Téléchargement du registre (ODRÉ)…
   145274 lignes lues
   35014 centroïdes de communes
-  Overpass : 29 tuiles, 0 à rafraîchir
-  OSM : 13980 objets (0 tuiles rafraîchies, 0 jamais extraites)
-  OSM : 1287 installations rapprochées, 354 exploitants récupérés
+  Overpass : 29 tuiles, 7 à rafraîchir
+  Overpass tuile 41.3,4.5,43.0,9.7 : 40 objets
+  Overpass tuile 43.0,1.5,44.5,4.5 : 272 objets
+  Overpass tuile 44.5,-5.3,46.0,-1.5 : 0 objets
+  Overpass tuile 44.5,-1.5,46.0,1.5 : 198 objets
+  Overpass tuile 44.5,1.5,46.0,4.5 : 150 objets
+  Overpass tuile 46.0,-5.3,47.5,-1.5 : 59 objets
+  Overpass tuile 46.0,1.5,47.5,4.5 : 248 objets
+  OSM : 13986 objets (7 tuiles rafraîchies, 0 jamais extraites)
+  OSM : 1288 installations rapprochées, 354 exploitants récupérés
   CRE : 8663 dossiers PV / stockage retenus (CRE)
   CRE : 597 installations rattachées à un dossier lauréat
 SIRENE : établissements de production d'électricité (NAF 35.11Z)…
