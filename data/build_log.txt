@@ -1,20 +1,30 @@
 Téléchargement du registre (ODRÉ)…
   145274 lignes lues
   35014 centroïdes de communes
-  Overpass : 29 tuiles, 0 à rafraîchir
-  OSM : 13986 objets (0 tuiles rafraîchies, 0 jamais extraites)
-  OSM : 1288 installations rapprochées, 354 exploitants récupérés
+  Overpass : 29 tuiles, 10 à rafraîchir
+  Overpass tuile 41.3,1.5,43.0,4.5 : 203 objets
+  Overpass tuile 43.0,4.5,44.5,9.7 : 415 objets
+  Overpass tuile 44.5,4.5,46.0,9.7 : 650 objets
+  Overpass tuile 46.0,-1.5,47.5,1.5 : 170 objets
+  Overpass tuile 47.5,-5.3,49.0,-1.5 : 73 objets
+  Overpass tuile 47.5,-1.5,49.0,1.5 : 120 objets
+  Overpass tuile 47.5,1.5,49.0,4.5 : 145 objets
+  Overpass tuile 47.5,4.5,49.0,9.7 : 1821 objets
+  Overpass tuile 49.0,1.5,51.2,4.5 : 245 objets
+  Overpass tuile 49.0,4.5,51.2,9.7 : 4408 objets
+  OSM : 14061 objets (10 tuiles rafraîchies, 0 jamais extraites)
+  OSM : 1289 installations rapprochées, 354 exploitants récupérés
   CRE : 8663 dossiers PV / stockage retenus (CRE)
   CRE : 597 installations rattachées à un dossier lauréat
 SIRENE : établissements de production d'électricité (NAF 35.11Z)…
-  téléchargement https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20261201-075748/stock-stocketablissement-parquet.parquet
-  téléchargement https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20261201-075253/stock-stockunitelegale-parquet.parquet
-  SIRENE : 394 / 518 sociétés candidates CRE retrouvées
-  SIRENE stock : 246181 établissements 35.11Z actifs dans 30449 communes, 162779 sociétés de production en France
-  SIRENE national : 291 installations rattachées par le nom du site ou de la commune
-  dirigeants : 0 SIREN interrogés en 0 s (0 échecs, 3 restants) ; 1575 exploitants précisés
-  dirigeants personnes physiques : 0 SIREN examinés en 0 s (0 échecs, 0 restants) ; 73 installations rattachées à un groupe
-  SIRENE : {'mode': 'stock Parquet', 'societes_rattachees': 1939, 'national': 291, 'exploitants': 1683, 'holdings': 1575, 'dirigeant_commun': 73}
+  téléchargement https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/a29c1297-1f92-4e2a-8f6b-8c902ce96c5f/20261231-081127/stock-stocketablissement-parquet.parquet
+  téléchargement https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/350182c9-148a-46e0-8389-76c2ec1374a3/20261231-080944/stock-stockunitelegale-parquet.parquet
+  SIRENE : 387 / 518 sociétés candidates CRE retrouvées
+  SIRENE stock : 247748 établissements 35.11Z actifs dans 30496 communes, 164192 sociétés de production en France
+  SIRENE national : 289 installations rattachées par le nom du site ou de la commune
+  dirigeants : 10 SIREN interrogés en 4 s (0 échecs, 3 restants) ; 1578 exploitants précisés
+  dirigeants personnes physiques : 2 SIREN examinés en 3 s (0 échecs, 0 restants) ; 66 installations rattachées à un groupe
+  SIRENE : {'mode': 'stock Parquet', 'societes_rattachees': 1933, 'national': 289, 'exploitants': 1685, 'holdings': 1578, 'dirigeant_commun': 66}
 Exploitants étrangers (GLEIF)…
   GLEIF : 13 sociétés étrangères en sommet de chaîne, 0 interrogées (0 restantes) ; 3 installations à exploitant étranger, 0 rattachées à leur maison mère
   Wikidata : 14 centrales solaires / stockage avec exploitant
